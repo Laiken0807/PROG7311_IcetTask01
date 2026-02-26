@@ -1,0 +1,15 @@
+﻿@model PROG7311_IceTask01.Models.Event
+
+<h2>Event Details</h2>
+
+<div>
+    <p><strong>Title:</strong> @Model.Title</p>
+    <p><strong>Category:</strong> @Model.Category</p>
+    <p><strong>Date:</strong> @Model.Date</p>
+    <p><strong>Location:</strong> @Model.Location</p>
+</div>
+
+<p>
+    <a asp-action="Edit" asp-route-id="@Model.Id">Edit</a> |
+    <a asp-action="Index">Back to List</a>
+</p>

@@ -1,0 +1,27 @@
+﻿@model PROG7311_IceTask01.Models.Event
+
+<h2>Create Event</h2>
+
+<form asp-action="Create">
+    <div>
+        <label>Title</label>
+        <input asp-for="Title" />
+    </div>
+
+    <div>
+        <label>Category</label>
+        <input asp-for="Category" />
+    </div>
+
+    <div>
+        <label>Date</label>
+        <input asp-for="Date" type="date" />
+    </div>
+
+    <div>
+        <label>Location</label>
+        <input asp-for="Location" />
+    </div>
+
+    <button type="submit">Create</button>
+</form>

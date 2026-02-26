@@ -1,0 +1,33 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<h1>Welcome to PROG7311 ICE Task 01</h1>
+
+<p>This is an Event Management System.</p>
+
+<hr />
+
+<div>
+    <h3>Navigation</h3>
+
+    <ul>
+        <li>
+            <a asp-controller="Account" asp-action="Register">
+                Register
+            </a>
+        </li>
+
+        <li>
+            <a asp-controller="Account" asp-action="Login">
+                Login
+            </a>
+        </li>
+
+        <li>
+            <a asp-controller="Events" asp-action="Index">
+                View Events
+            </a>
+        </li>
+    </ul>
+</div>

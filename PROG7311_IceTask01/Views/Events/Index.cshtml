@@ -1,0 +1,40 @@
+﻿@model IEnumerable<PROG7311_IceTask01.Models.Event>
+
+<h2>Events</h2>
+
+<form method="get">
+    <input type="text" name="searchString" placeholder="Search events..." />
+    <button type="submit">Search</button>
+</form>
+
+<p>
+    <a asp-action="Create">Create New Event</a>
+</p>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Title</th>
+            <th>Category</th>
+            <th>Date</th>
+            <th>Location</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model)
+{
+        <tr>
+            <td>@item.Title</td>
+            <td>@item.Category</td>
+            <td>@item.Date</td>
+            <td>@item.Location</td>
+            <td>
+                <a asp-action="Edit" asp-route-id="@item.Id">Edit</a> |
+                <a asp-action="Details" asp-route-id="@item.Id">Details</a> |
+                <a asp-action="Delete" asp-route-id="@item.Id">Delete</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>
